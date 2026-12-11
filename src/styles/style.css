@@ -1,17 +1,17 @@
 :root{
-    --bg:#f4f8f2; --surface:#ffffff; --surface-2:#e8f0e1; --ink:#17251c; --muted:#55645a;
-    --gold:#0a6b35; --gold-bright:#8dc63f; --gold-soft:#e6f2da; --line:#d2ddc8;
-    --dark:#0d2016; --on-dark:#eef5e6; --on-dark-muted:#b3c2ae;
-    --danger:#b3352b; --ok:#1e7a46; --focus:#0a6b35;
+    --bg:#f6f8f1; --surface:#ffffff; --surface-2:#e9efe0; --ink:#1d260f; --muted:#5b6650;
+    --gold:#3f6212; --gold-bright:#84cc16; --gold-soft:#eef4dd; --line:#d9dfc9;
+    --dark:#1a2e05; --on-dark:#eef2f8; --on-dark-muted:#bfcdb0;
+    --danger:#b3352b; --ok:#1e7a46; --focus:#65a30d;
     --shadow:0 10px 30px rgba(18,24,31,.10), 0 2px 6px rgba(18,24,31,.06);
     --radius:14px;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#0b120d; --surface:#131c15; --surface-2:#1c2a1f; --ink:#e8f0e2; --muted:#a5b5a1;
-      --gold:#6fc287; --gold-bright:#a9dc7a; --gold-soft:#1d2b1a; --line:#2a3a2d;
-      --dark:#08130c; --on-dark:#eef5e6; --on-dark-muted:#a5b5a1;
+      --bg:#0b1105; --surface:#17220a; --surface-2:#22330c; --ink:#edf3e0; --muted:#a9b898;
+      --gold:#a3e635; --gold-bright:#a3e635; --gold-soft:#22330c; --line:#31431a;
+      --dark:#0a1403; --on-dark:#eef2f8; --on-dark-muted:#a9b898;
       --danger:#e07a6f; --ok:#5cc78c; --focus:#a9dc7a;
       --shadow:0 10px 30px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.35);
       color-scheme: dark;
@@ -106,7 +106,7 @@
   .hero-in{ position:relative; z-index:1; padding-block:clamp(56px,10vw,110px); max-width:760px; }
   .hero h1{ font-size:clamp(2.3rem, 6vw, 4rem); font-weight:600; }
   .hero h1 em{ font-style:normal; color:var(--gold-bright); }
-  .hero p.lede{ margin-top:16px; font-size:clamp(1.02rem,2vw,1.2rem); color:#e8e2d2; max-width:56ch; }
+  .hero p.lede{ margin-top:16px; font-size:clamp(1.02rem,2vw,1.2rem); color:#e6eeda; max-width:56ch; }
   .hero-actions{ display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
   .hero-stats{ display:flex; flex-wrap:wrap; gap:0; margin-top:44px; border-top:1px solid rgba(255,255,255,.25); }
   .hero-stats div{ padding:16px 28px 4px 0; margin-right:28px; }
@@ -230,7 +230,7 @@
   .offer-badge.green{ background:var(--ok); color:#fff; }
   .offer-badge.ghost{ background:rgba(10,14,18,.55); color:var(--on-dark); border:1.5px solid rgba(255,255,255,.55); }
   .p-hero h1{ font-size:clamp(2.4rem,6vw,4.2rem); font-weight:600; }
-  .p-tagline{ margin-top:8px; font-size:clamp(1rem,2.2vw,1.25rem); color:#e8e2d2; max-width:56ch; }
+  .p-tagline{ margin-top:8px; font-size:clamp(1rem,2.2vw,1.25rem); color:#e6eeda; max-width:56ch; }
   .p-loc{ margin-top:6px; font-weight:700; color:var(--gold-bright); letter-spacing:.02em; }
 
   .anchor-nav{
@@ -295,7 +295,7 @@
     text-align:center; color:var(--on-dark); padding:20px;
   }
   .photo-band h2{ font-size:clamp(1.9rem,4.4vw,3rem); }
-  .photo-band p{ color:#e8e2d2; margin-top:8px; max-width:52ch; }
+  .photo-band p{ color:#e6eeda; margin-top:8px; max-width:52ch; }
   .amen-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:18px; margin-top:22px; }
   .amen-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); }
   .amen-card img{ width:100%; aspect-ratio:3/2; object-fit:cover; }
@@ -498,3 +498,35 @@
 @keyframes leadpop-fade{ from{ opacity:0 } to{ opacity:1 } }
 @keyframes leadpop-pop{ from{ opacity:0; transform:translateY(14px) scale(.98) } to{ opacity:1; transform:none } }
 @media (prefers-reduced-motion: reduce){ .leadpop-overlay, .leadpop-wrap{ animation:none } }
+
+  /* ===== Gaurs design alignment (user order 2026-12-11: "jo Gaur wala design hai usse hi lekar chalna") =====
+     White base, lime #84cc16 accents, deep-green bands — Gaurs palette/treatments
+     mapped onto ATS classes. Content, routes and features unchanged. */
+  body{ background:#ffffff; }
+  section.block.alt, .alt{ background:#f2f6e9; }
+  header.site-head{ background:linear-gradient(180deg,#243a08,#162603); border-bottom:2px solid #84cc16; }
+  header.site-head .main-nav a:hover{ color:#bef264; background:rgba(132,204,22,.16); }
+  .head-call{ background:linear-gradient(135deg,#bef264,#84cc16); color:#1a2e05; }
+  .head-call:hover{ background:linear-gradient(135deg,#a3e635,#65a30d); color:#1a2e05; }
+  .btn{ background:linear-gradient(135deg,#bef264,#84cc16); border-color:#84cc16; color:#1a2e05; }
+  .btn:hover{ background:linear-gradient(135deg,#a3e635,#65a30d); border-color:#65a30d; color:#1a2e05; }
+  .btn.ghost{ background:#fff; color:#1d260f; border-color:rgba(132,204,22,.55); }
+  .btn.ghost:hover{ border-color:#3f6212; color:#3f6212; background:#eef4dd; }
+  .btn.wa{ background:#1faa55; border-color:#1faa55; color:#fff; }
+  .hero{ background:linear-gradient(180deg,#1c3005,#0f1c02); }
+  .hero::after{ background:linear-gradient(90deg, rgba(18,30,5,.82) 0%, rgba(18,30,5,.45) 55%, rgba(18,30,5,.08) 100%); }
+  .p-hero{ background:#1a2e05; }
+  .p-hero::after{ background:linear-gradient(90deg, rgba(17,32,2,.9) 0%, rgba(17,32,2,.35) 52%, rgba(17,32,2,.08) 100%); }
+  .eyebrow{ color:#3f6212; }
+  .card{ background:#fff; border:1px solid rgba(132,204,22,.45); }
+  .card-media img{ height:170px; }
+  .card-loc{ color:#3f4a33; }
+  .card-conf{ color:#1d260f; }
+  .price-note{ color:#3f6212; }
+  .badge{ background:#1a2e05; color:#bef264; }
+  .chip[aria-pressed="true"]{ background:#1a2e05; border-color:#1a2e05; color:#bef264; }
+  .corridor{ background:linear-gradient(135deg,#3f6212,#1a2e05); }
+  .anchor-nav{ background:#1a2e05; }
+  form.mini, .facts{ border-color:rgba(132,204,22,.45); }
+  .leadpop-submit{ background:linear-gradient(135deg,#bef264,#84cc16) !important; color:#1a2e05 !important; }
+  footer, .site-foot{ background:linear-gradient(180deg,#1c3005,#0f1c02); }
