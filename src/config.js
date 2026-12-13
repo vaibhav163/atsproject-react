@@ -15,8 +15,7 @@ export const SITE = {
     templateId: "template_bdjcyq6",
   },
   formEndpoint: "",
-  // Conversion tracking — paste your real IDs to activate (trackers only
-  // load after the visitor consents; events always queue to dataLayer).
+  // Conversion tracking IDs (events queue to dataLayer for GTM).
   gaId: "", // e.g. "G-XXXXXXXXXX"
   googleAdsId: "", // e.g. "AW-794330788" (seen in the source site's code)
   metaPixelId: "", // e.g. "478183509607003" (seen in the source site's code)
