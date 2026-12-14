@@ -8,6 +8,8 @@ import { CITIES } from "./config.js";
 import { projectBySlug } from "./data/projects.js";
 import { startPhotoSafety } from "./lib/photoSafety.js";
 import About from "./pages/About.jsx";
+import BlogPost from "./pages/BlogPost.jsx";
+import Blogs from "./pages/Blogs.jsx";
 import CityPage from "./pages/CityPage.jsx";
 import Contact from "./pages/Contact.jsx";
 import Home from "./pages/Home.jsx";
@@ -70,6 +72,8 @@ export default function App() {
                 element={<CityPage citySlug={c.slug} />}
               />
             ))}
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/blogs/:slug" element={<BlogPost />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/404" element={<NotFound />} />
