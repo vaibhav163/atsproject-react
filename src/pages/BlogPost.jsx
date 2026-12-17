@@ -5,10 +5,12 @@ import Seo from "../components/Seo.jsx";
 import { SITE } from "../config.js";
 import { blogBySlug } from "../data/blogs.js";
 import { track } from "../lib/tracking.js";
+import AtsCodenameHotcake150 from "./blog-posts/AtsCodenameHotcake150.jsx";
 import AtsDestinairePhase2 from "./blog-posts/AtsDestinairePhase2.jsx";
 import NotFound from "./NotFound.jsx";
 
 const POST_BODIES = {
+  "ats-codename-hotcake-150-sector-150-noida": AtsCodenameHotcake150,
   "ats-destinaire-phase-2-sector-1-greater-noida-west": AtsDestinairePhase2,
 };
 
@@ -82,10 +84,10 @@ export default function BlogPost() {
         </p>
         <Body post={post} />
       </article>
-      <section className="block blog-enquiry" aria-label="Enquire about ATS Destinaire Phase 2">
+      <section className="block blog-enquiry" aria-label={post.enquiryHeading}>
         <EnquiryForm
           defaultProject={post.projectSlug}
-          heading="Enquire about ATS Destinaire Phase 2"
+          heading={post.enquiryHeading}
         />
       </section>
     </div>

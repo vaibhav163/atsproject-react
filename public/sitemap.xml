@@ -71,6 +71,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.atsproject.in/blogs</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.atsproject.in/blogs/ats-codename-hotcake-150-sector-150-noida</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.atsproject.in/blogs/ats-destinaire-phase-2-sector-1-greater-noida-west</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.atsproject.in/about</loc>
     <lastmod>2026-11-28</lastmod>
     <priority>0.6</priority>
@@ -79,16 +94,6 @@
     <loc>https://www.atsproject.in/contact</loc>
     <lastmod>2026-11-28</lastmod>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.atsproject.in/blogs</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.atsproject.in/blogs/ats-destinaire-phase-2-sector-1-greater-noida-west</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.atsproject.in/projects/ats-bouquet-sector-132-noida-expressway</loc>
