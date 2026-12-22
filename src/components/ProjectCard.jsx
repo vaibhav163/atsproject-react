@@ -1,4 +1,7 @@
 import { Link } from "react-router-dom";
+import { statusLabel } from "../data/projects/index.js";
+import { openLead } from "./Header.jsx";
+import Icon from "./Icon.jsx";
 
 export function projectLocLine(p) {
   if (!p.location) return p.cityName;
@@ -7,43 +10,31 @@ export function projectLocLine(p) {
 
 export default function ProjectCard({ p, eager = false }) {
   const img = p.hero || (p.gallery && p.gallery[0]) || "";
+  const label = statusLabel(p);
+  const price = () => openLead({ project: p.slug, intent: "Price List", button: "Send Me Price List" });
   return (
-    <article className="card">
-      <Link className="card-media" to={"/projects/" + p.slug} aria-label={"View " + p.name}>
+    <article className="ap-card">
+      <Link className="ap-card-img" to={"/projects/" + p.slug} aria-label={"View " + p.name}>
         {img ? (
-          <img
-            src={img}
-            alt={p.name + " — " + projectLocLine(p)}
+          <img src={img} alt={p.name + " — " + projectLocLine(p)}
             {...(eager ? { fetchPriority: "high" } : { loading: "lazy", decoding: "async" })}
-            width="960"
-            height="640"
-          />
-        ) : (
-          <span className="card-noimg" aria-hidden="true">
-            {p.name}
-          </span>
-        )}
-        <span className="badge">{p.type}</span>
-        {p.status ? (
-          <span className="badge done" style={{ left: "auto", right: 12 }}>
-            {p.status}
-          </span>
+            width="960" height="640" />
         ) : null}
+        <span className="ap-badge">{label}</span>
+        <span className="ap-badge green">{p.type}</span>
       </Link>
-      <div className="card-body">
-        <h3>
-          <Link to={"/projects/" + p.slug}>{p.name}</Link>
-        </h3>
-        <p className="card-loc">
-          <span aria-hidden="true">📍</span>
-          {projectLocLine(p)}
-        </p>
-        {p.config ? <p className="card-conf">{p.config}</p> : null}
-        <p className="card-desc">{p.metaDesc}</p>
-        <div className="card-foot">
-          <span className="price-note">{p.startingPrice ? "From " + p.startingPrice : "Price on request"}</span>
-          <Link className="btn small ghost" to={"/projects/" + p.slug}>
-            Details →
+      <div className="ap-card-body">
+        <h3><Link to={"/projects/" + p.slug}>{p.name}</Link></h3>
+        <p className="ap-card-loc"><Icon name="pin" size={18} /> {projectLocLine(p)}</p>
+        {p.config ? (
+          <button type="button" className="ap-card-config" onClick={price}>{p.config}</button>
+        ) : null}
+        <div className="ap-card-foot">
+          <button type="button" className="ap-card-price" onClick={price}>
+            {p.startingPrice ? "From " + p.startingPrice : "Price on Request"}
+          </button>
+          <Link className="ap-btn green small" to={"/projects/" + p.slug}>
+            View Details <span aria-hidden="true">→</span>
           </Link>
         </div>
       </div>

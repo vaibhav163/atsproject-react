@@ -2,7 +2,7 @@
 // form keys and tracking IDs. Everything else reads from here.
 export const SITE = {
   url: "https://www.atsproject.in",
-  name: "ATS Projects — Authorized Channel Partner",
+  name: "ATS Projects — ",
   builder: "ATS Group",
   phoneDisplay: "+91 87997 56026",
   phoneIntl: "918799756026",

@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import EnquiryForm from "../components/EnquiryForm.jsx";
 import Seo from "../components/Seo.jsx";
 import { SITE } from "../config.js";
-import { blogBySlug } from "../data/blogs.js";
+import { blogBySlug } from "../data/blogs/index.js";
 import { track } from "../lib/tracking.js";
 import AtsCodenameHotcake150 from "./blog-posts/AtsCodenameHotcake150.jsx";
 import AtsDestinairePhase2 from "./blog-posts/AtsDestinairePhase2.jsx";
@@ -60,7 +60,7 @@ export default function BlogPost() {
     },
   ];
   return (
-    <div className="wrap">
+    <div className="ap"><div className="ap-wrap" style={{ paddingBlock: "34px 70px" }}>
       <Seo
         title={post.seoTitle}
         description={post.description}
@@ -68,14 +68,14 @@ export default function BlogPost() {
         image={post.cover}
         jsonLd={jsonLd}
       />
-      <nav className="crumbs" aria-label="Breadcrumb">
+      <nav className="ap-crumbs" aria-label="Breadcrumb" style={{ paddingTop: 0, marginBottom: 24 }}>
         <Link to="/">Home</Link>
         <span aria-hidden="true">›</span>
         <Link to="/blogs">Blogs</Link>
         <span aria-hidden="true">›</span>
         <span aria-current="page">{post.title}</span>
       </nav>
-      <article className="blog-article">
+      <article className="ap-article">
         <p className="eyebrow">{post.category}</p>
         <h1>{post.title}</h1>
         <p className="blog-meta">
@@ -84,12 +84,13 @@ export default function BlogPost() {
         </p>
         <Body post={post} />
       </article>
-      <section className="block blog-enquiry" aria-label={post.enquiryHeading}>
+      <section aria-label={post.enquiryHeading} style={{ maxWidth: 760, margin: "48px auto 0" }}>
         <EnquiryForm
           defaultProject={post.projectSlug}
           heading={post.enquiryHeading}
         />
       </section>
+    </div>
     </div>
   );
 }

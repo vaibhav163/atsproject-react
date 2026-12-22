@@ -72,7 +72,7 @@ im.save(os.path.join(ASSETS, "og-image.jpg"), quality=85)
 print("og-image.jpg from", og_src)
 
 manifest = {
-    "name": "ATS Projects — Authorized Channel Partner",
+    "name": "ATS Projects — ",
     "short_name": "ATS Projects",
     "start_url": "/",
     "display": "standalone",

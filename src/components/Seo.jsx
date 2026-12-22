@@ -48,7 +48,7 @@ export default function Seo({ title, description, path = "", image, jsonLd }) {
 // The per-page SEO values for the main (non-project) pages.
 export const PAGE_SEO = {
   home: {
-    t: "ATS Projects in Noida, Greater Noida & Ghaziabad | Authorized Channel Partner",
+    t: "ATS Projects in Noida, Greater Noida & Ghaziabad | ",
     d: "Explore 30 ATS Group projects — ATS Knightsbridge, Le Grandiose, Picturesque Reprieves, Pious Hideaways, Destinaire, Happy Trails and more across Noida, Greater Noida and Ghaziabad. Call +91 87997 56026.",
   },
   projects: {
@@ -61,10 +61,10 @@ export const PAGE_SEO = {
   },
   contact: {
     t: "Enquire — ATS Group Projects | Call +91 87997 56026",
-    d: "Enquire about any ATS Group project: price lists, availability, site visits and booking assistance from the authorized channel partner desk. Call or WhatsApp +91 87997 56026.",
+    d: "Enquire about any ATS Group project: price lists, availability, site visits and booking assistance from the  desk. Call or WhatsApp +91 87997 56026.",
   },
   notfound: {
-    t: "Page Not Found (404) | ATS Projects — Authorized Channel Partner",
+    t: "Page Not Found (404) | ATS Projects — ",
     d: "The page you requested could not be found. Browse all ATS Group projects in Noida, Greater Noida and Ghaziabad instead.",
   },
 };

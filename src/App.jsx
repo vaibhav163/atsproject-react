@@ -5,7 +5,7 @@ import Footer from "./components/Footer.jsx";
 import Header from "./components/Header.jsx";
 import { ToastProvider } from "./components/Toast.jsx";
 import { CITIES } from "./config.js";
-import { projectBySlug } from "./data/projects.js";
+import { projectBySlug } from "./data/projects/index.js";
 import { startPhotoSafety } from "./lib/photoSafety.js";
 import About from "./pages/About.jsx";
 import BlogPost from "./pages/BlogPost.jsx";
@@ -13,6 +13,7 @@ import Blogs from "./pages/Blogs.jsx";
 import CityPage from "./pages/CityPage.jsx";
 import Contact from "./pages/Contact.jsx";
 import Home from "./pages/Home.jsx";
+import Legal from "./pages/Legal.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import ProjectDetail from "./pages/ProjectDetail.jsx";
 import Projects from "./pages/Projects.jsx";
@@ -76,6 +77,9 @@ export default function App() {
             <Route path="/blogs/:slug" element={<BlogPost />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy" element={<Legal kind="privacy" />} />
+            <Route path="/terms" element={<Legal kind="terms" />} />
+            <Route path="/disclaimer" element={<Legal kind="disclaimer" />} />
             <Route path="/404" element={<NotFound />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

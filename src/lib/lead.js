@@ -1,5 +1,5 @@
 import { SITE } from "../config.js";
-import { projectBySlug, waLink } from "../data/projects.js";
+import { projectBySlug, waLink } from "../data/projects/index.js";
 import { track } from "./tracking.js";
 
 // Shared lead delivery. Primary route: EmailJS REST (keys in config.js).

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { SITE } from "../config.js";
-import { PROJECTS, projectBySlug } from "../data/projects.js";
+import { PROJECTS, projectBySlug, sortProjects } from "../data/projects/index.js";
 import { submitLead, validName, validPhone } from "../lib/lead.js";
 import { track } from "../lib/tracking.js";
 import { useToast } from "./Toast.jsx";
@@ -90,7 +90,7 @@ export default function EnquiryForm({ defaultProject = "", heading = "Request a 
       <label>
         Project of interest
         <select name="project" value={project} onChange={(e) => setProject(e.target.value)}>
-          {PROJECTS.map((p) => (
+          {sortProjects(PROJECTS).map((p) => (
             <option key={p.slug} value={p.slug}>
               {p.name} — {p.location}
             </option>
